@@ -1,0 +1,15 @@
+<resources>
+    <string name="app_name">prakt15_1</string>
+    <string name="slogan">ПРИВЕТ</string>
+    <string name="hello">Наслаждайся отборочными.\n Будь внимателен. \n
+Делай хорошо. </string>
+    <string name="registr">Еще нет аккаунта? Зарегистрируйтесь</string>
+    <string name="voiti">Войти в аккаунт</string>
+    <string name="reg">Sing in</string>
+    <string name="regis">Register</string>
+    <string name="profile">Профиль</string>
+    <string name="title_activity_home_fragment">HomeFragment</string>
+    <string name="title_home">Home</string>
+    <string name="title_dashboard">Dashboard</string>
+    <string name="title_notifications">Notifications</string>
+</resources>
